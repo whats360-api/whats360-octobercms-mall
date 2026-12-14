@@ -1,0 +1,35 @@
+{
+  "plugin": "Whats360.Mall",
+  "version": "1.0.0",
+  "package": "whats360/mall-plugin",
+  "tested": {
+    "october": "4.4.15",
+    "offline_mall": "3.8.49"
+  },
+  "requires": [
+    "Whats360.OrderAlerts",
+    "OFFLINE.Mall",
+    "RainLab.User"
+  ],
+  "license": "GPL-3.0-only",
+  "icon": "assets/images/icon.png",
+  "screens": {
+    "mall-orders": "docs/images/mall-orders.png",
+    "mall-recipient": "docs/images/mall-recipient.png",
+    "mall-log": "docs/images/mall-log.png",
+    "connection": "docs/images/connection.png",
+    "delivery": "docs/images/delivery.png",
+    "events": "docs/images/events.png",
+    "mapping": "docs/images/mapping.png",
+    "templates": "docs/images/templates.png",
+    "usage-guide": "docs/images/usage-guide.png"
+  },
+  "documentation": {
+    "ar": "docs/ar/screens.md",
+    "en": "docs/en/screens.md",
+    "pdf": "docs/whats360-mall-ar.pdf"
+  },
+  "secret_locations": [
+    "API token in base extension settings; no credential value in source export."
+  ]
+}
